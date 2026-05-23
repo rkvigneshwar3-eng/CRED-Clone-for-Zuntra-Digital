@@ -1,0 +1,141 @@
+{
+  "cdn": {
+    "images": "https://web-images.credcdn.in/v2/_next/assets/images/landing",
+    "videos": "https://web-images.credcdn.in/v2/_next/assets/videos/landing",
+    "icons": "https://web-images.credcdn.in/v2/_next/assets/icons"
+  },
+  "logo": {
+    "favicon": "https://web-images.credcdn.in/v2/_next/assets/icons/logo.png",
+    "og": "https://web-images.credcdn.in/v2/_next/assets/images/landing/og-img.png"
+  },
+  "hero": {
+    "desktop": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/desktop/hero-desktop.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/hero-desktop-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/hero-desktop-fallback.jpg?tr=q-95"
+    },
+    "tablet": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/tablet/hero-mobile.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/hero-mobile-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/hero-mobile-fallback.jpg?tr=q-95"
+    },
+    "mobile": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/mobile/hero-mobile.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/hero-mobile-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/hero-mobile-fallback.jpg?tr=q-95"
+    }
+  },
+  "phoneTicker": {
+    "desktop": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/desktop/phone-ticker-desktop-final.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/phone-ticker-desktop-poster-final.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/phone-ticker-desktop-fallback-final.jpg?tr=q-95"
+    },
+    "tablet": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/tablet/phone-ticker-mobile-final.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/phone-ticker-mobile-poster-final.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/phone-ticker-mobile-fallback-final.jpg?tr=q-95"
+    },
+    "mobile": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/mobile/phone-ticker-mobile-final.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/phone-ticker-mobile-poster-final.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/phone-ticker-mobile-fallback-final.jpg?tr=q-95"
+    }
+  },
+  "ccbp": {
+    "desktop": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/desktop/ccbp-fold-d.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/ccbp-fold-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/ccbp-fold-fallback.jpg?tr=q-95"
+    },
+    "tablet": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/tablet/ccbp-fold-m.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/ccbp-fold-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/ccbp-fold-fallback.jpg?tr=q-95"
+    },
+    "mobile": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/mobile/ccbp-fold-m.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/ccbp-fold-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/ccbp-fold-fallback.jpg?tr=q-95"
+    }
+  },
+  "rewards": {
+    "desktop": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/desktop/rewards-desktop-final.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/rewards-desktop-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/desktop/rewards-desktop-fallback.jpg?tr=q-95"
+    },
+    "tablet": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/tablet/rewards-mobile-final.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/rewards-mobile-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/tablet/rewards-mobile-fallback.jpg?tr=q-95"
+    },
+    "mobile": {
+      "video": "https://web-images.credcdn.in/v2/_next/assets/videos/landing/mobile/rewards-mobile-final.mp4?tr=q-95",
+      "poster": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/rewards-mobile-poster.jpg?tr=q-95",
+      "fallback": "https://web-images.credcdn.in/v2/_next/assets/images/landing/mobile/rewards-mobile-fallback.jpg?tr=q-95"
+    }
+  },
+  "misc": {
+    "security": "https://web-images.credcdn.in/v2/_next/assets/images/landing/security-final-2.png",
+    "plusIcon": "https://web-images.credcdn.in/v2/_next/assets/images/landing/plus-icon.png"
+  },
+  "nav": {
+    "products": [
+      { "label": "CRED Money", "href": "https://cred.club/money" },
+      { "label": "CRED Mint", "href": "https://cred.club/mint" },
+      { "label": "CRED Garage", "href": "https://cred.club/garage" },
+      { "label": "CRED Cash+", "href": "https://cred.club/cash" },
+      { "label": "Scan & Pay", "href": "https://cred.club/scan-and-pay" },
+      { "label": "Tap to Pay", "href": "https://cred.club/tap-to-pay" },
+      { "label": "Pay Anyone", "href": "https://cred.club/pay-anyone" },
+      { "label": "RuPay Cards on UPI", "href": "https://cred.club/rupay" }
+    ]
+  },
+  "footer": {
+    "deepLink": "https://app.cred.club/k63y/ciofyb98",
+    "credPlusFeatures": [
+      "airport lounges",
+      "zero forex markup",
+      "golf benefits",
+      "concierge",
+      "travel insurance",
+      "movie offers",
+      "dining deals"
+    ],
+    "links": {
+      "company": [
+        { "label": "About", "href": "https://cred.club/about" },
+        { "label": "Careers", "href": "https://cred.club/careers" },
+        { "label": "Blog", "href": "https://blog.cred.club" }
+      ],
+      "legal": [
+        { "label": "Privacy Policy", "href": "https://cred.club/privacy" },
+        { "label": "Terms of Use", "href": "https://cred.club/tnc" },
+        { "label": "Responsible Disclosure", "href": "https://cred.club/responsible-disclosure" }
+      ],
+      "support": [
+        { "label": "Help", "href": "https://help.cred.club" },
+        { "label": "Contact Us", "href": "https://cred.club/contact" }
+      ]
+    }
+  },
+  "colors": {
+    "navy": "#14142a",
+    "slate": "#222e3a",
+    "midBlue": "#293a53",
+    "grey": "#4a5764",
+    "purpleGrey": "#82829c",
+    "nearWhite": "#f5f6f7",
+    "lavender": "#f2f5ff",
+    "blue": "#3066ff",
+    "teal": "#00c3c3",
+    "purple": "#a15aff",
+    "green": "#20df9e",
+    "orange": "#ff7700",
+    "gradientBlue": "radial-gradient(106.41% 128.47% at 50.15% 128.47%, #23abff, #3066ff)",
+    "gradientTeal": "radial-gradient(92.26% 118.88% at 50.15% 0.13%, #00c3c3, #00aab3)",
+    "gradientPurple": "radial-gradient(165.12% 115.56% at 50.15% 0.13%, #a15aff, #00a0eb)",
+    "footerBg": "linear-gradient(254.14deg, #fafbff 0.04%, #f5f8ff 100.04%)"
+  }
+}
