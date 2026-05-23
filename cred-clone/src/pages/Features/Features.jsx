@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { ArrowIcon } from '../../components/Navbar'
+import { FaCreditCard, FaSeedling, FaCar, FaBolt, FaPlane, FaShoppingBag } from 'react-icons/fa'
 
 const features = [
   {
@@ -56,32 +57,32 @@ const products = [
   {
     name: 'CRED Money',
     desc: 'a digital bank account built for the creditworthy',
-    icon: '💳',
+    icon: <FaCreditCard />,
   },
   {
     name: 'CRED Mint',
     desc: 'grow your savings with smart investments',
-    icon: '🌱',
+    icon: <FaSeedling />,
   },
   {
     name: 'CRED Garage',
     desc: "manage your cars' vitals in one place",
-    icon: '🚗',
+    icon: <FaCar />,
   },
   {
     name: 'CRED Cash+',
     desc: 'instant credit line for the trustworthy',
-    icon: '⚡',
+    icon: <FaBolt />,
   },
   {
     name: 'CRED Travel',
     desc: 'premium travel experiences for members',
-    icon: '✈️',
+    icon: <FaPlane />,
   },
   {
     name: 'CRED Store',
     desc: 'exclusive products at members-only prices',
-    icon: '🛍️',
+    icon: <FaShoppingBag />,
   },
 ]
 
